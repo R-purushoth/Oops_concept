@@ -83,7 +83,7 @@ public class InheritanceExample{
         customer_1.depositMoney(1000);
         System.out.println("After deposit amount Balance is : "+customer_1.getBalance());
         customer_1.withdrawMoney(500);
-        System.out.println("After withdraw anount Balance is : "+customer_1.getBalance());
+        System.out.println("After withdraw amount Balance is : "+customer_1.getBalance());
 
     }
 }
